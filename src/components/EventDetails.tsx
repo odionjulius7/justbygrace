@@ -80,7 +80,7 @@ export const EventDetails: React.FC = () => {
             Order of Celebrations
           </h2>
           <p className="max-w-2xl mx-auto text-[#6D6154] text-base font-light">
-            Saturday, 27th of February 2027 • Starting at 10:00 AM prompt • Ijegun, Lagos.
+            Saturday, 13th of February 2027 • Starting at 10:00 AM prompt • Ijegun, Lagos.
           </p>
 
           {/* Filter Tab Selector */}

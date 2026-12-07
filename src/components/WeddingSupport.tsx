@@ -258,7 +258,7 @@ export const WeddingSupport: React.FC = () => {
                   size="lg"
                   onClick={() =>
                     (window.location.href =
-                      'mailto:odionjulius7@gmail.com?subject=Special%20Guest%20Reservation%20Request%20-%20Julius%20%26%20Temi%20Wedding&body=Dear%20Julius%20%26%20Temi%2C%0A%0AI%20am%20writing%20to%20request%2Fconfirm%20my%20Special%20Guest%20Area%20reservation%20for%20the%20wedding%20on%20February%2027th%2C%202027%20in%20Ijegun.%0A%0AFull%20Name%3A%20%0ANumber%20of%20Seats%3A%20%0APhone%20Number%3A%20%0ANotes%2FSpecial%20Arrangements%3A%20')
+                      'mailto:odionjulius7@gmail.com?subject=Special%20Guest%20Reservation%20Request%20-%20Julius%20%26%20Temi%20Wedding&body=Dear%20Julius%20%26%20Temi%2C%0A%0AI%20am%20writing%20to%20request%2Fconfirm%20my%20Special%20Guest%20Area%20reservation%20for%20the%20wedding%20on%20February%2013th%2C%202027%20in%20Ijegun.%0A%0AFull%20Name%3A%20%0ANumber%20of%20Seats%3A%20%0APhone%20Number%3A%20%0ANotes%2FSpecial%20Arrangements%3A%20')
                   }
                   className="w-full sm:w-auto shadow-md flex items-center justify-center gap-2"
                 >

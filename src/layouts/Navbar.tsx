@@ -57,7 +57,7 @@ export const Navbar: React.FC = () => {
               Julius & Temi
             </span>
             <span className="text-[10px] uppercase tracking-widest text-[#8F7E6D]">
-              #JustByGrace • 27.02.2027
+              #JustByGrace • 13.02.2027
             </span>
           </div>
         </a>

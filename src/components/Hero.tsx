@@ -110,7 +110,7 @@ export const Hero: React.FC = () => {
         >
           <div className="flex items-center gap-2">
             <Calendar className="w-4 h-4 text-[#AA7C11]" />
-            <span className="font-semibold tracking-wide">Saturday, 27th February 2027 • 10:00 AM</span>
+            <span className="font-semibold tracking-wide">Saturday, 13th February 2027 • 10:00 AM</span>
           </div>
           <span className="hidden sm:inline text-[#D4C4AF]">|</span>
           <div className="flex items-center gap-2">

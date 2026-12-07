@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
         <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-[#BDB2A2] mb-6">
           <span className="flex items-center gap-1.5">
             <Calendar className="w-4 h-4 text-[#C5A059]" />
-            27th of February 2027 • 10:00 AM
+            13th of February 2027 • 10:00 AM
           </span>
           <span className="text-[#645A4D]">•</span>
           <span className="flex items-center gap-1.5">

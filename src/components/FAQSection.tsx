@@ -15,7 +15,7 @@ export const FAQSection: React.FC = () => {
     {
       question: 'What is the schedule between the Traditional and White Wedding?',
       answer:
-        'Both celebrations take place on Saturday, 27th of February 2027 in Ijegun. The Traditional Engagement ceremony begins at 10:00 AM prompt, followed by the White Church Matrimony at 1:30 PM and the Grand Reception at 4:00 PM.',
+        'Both celebrations take place on Saturday, 13th of February 2027 in Ijegun. The Traditional Engagement ceremony begins at 10:00 AM prompt, followed by the White Church Matrimony at 1:30 PM and the Grand Reception at 4:00 PM.',
     },
     {
       question: 'Is this wedding strictly by personal invitation?',

@@ -339,7 +339,7 @@ export const MediaSlider: React.FC = () => {
                   </span>
                 </div>
                 <div className="text-xs text-[#A89C8F]">
-                  Saturday, 27th February 2027 • Ijegun, Lagos
+                  Saturday, 13th February 2027 • Ijegun, Lagos
                 </div>
               </div>
             </motion.div>

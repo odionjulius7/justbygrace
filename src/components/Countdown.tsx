@@ -3,8 +3,8 @@ import { motion } from 'framer-motion'
 import { Clock } from 'lucide-react'
 
 export const Countdown: React.FC = () => {
-  // 10:00 AM on 27th February 2027
-  const targetDate = new Date(2027, 1, 27, 10, 0, 0)
+  // 10:00 AM on 13th February 2027
+  const targetDate = new Date(2027, 1, 13, 10, 0, 0)
 
   const calculateTimeLeft = () => {
     const diff = targetDate.getTime() - new Date().getTime()
@@ -53,7 +53,7 @@ export const Countdown: React.FC = () => {
           Until Julius & Temi Say <span className="italic font-light">"I Do"</span>
         </h2>
         <p className="text-xs uppercase tracking-widest text-[#8A7968] mb-8 font-medium">
-          Saturday, 27th February 2027 • 10:00 AM • Ijegun, Lagos
+          Saturday, 13th February 2027 • 10:00 AM • Ijegun, Lagos
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-2xl mx-auto">
